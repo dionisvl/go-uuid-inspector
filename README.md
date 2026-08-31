@@ -1,5 +1,7 @@
 # UUID Inspector
 
+[![CI](https://github.com/dionisvl/go-uuid-inspector/actions/workflows/ci.yml/badge.svg)](https://github.com/dionisvl/go-uuid-inspector/actions/workflows/ci.yml)
+
 Small Go web service for inspecting UUIDs across multiple representations. It accepts common UUID formats, normalizes them, shows derived encodings, and extracts timestamps from time-based UUID versions.
 
 The project is intentionally compact: HTTP handlers are separated from parsing logic, the parser is covered by tests, and the app can run locally, in Docker, or on Fly.io.
@@ -99,3 +101,6 @@ go test ./internal/parser -v
 
 Symfony has a useful `uuid:inspect` command. This project brings the same kind of inspection workflow to a small standalone Go web service that can be opened in a browser or deployed as a tiny utility.
 
+## License
+
+MIT — see [LICENSE](LICENSE).
